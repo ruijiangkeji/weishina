@@ -1,9 +1,14 @@
 {
-    "products": {
-        "002": {
-            "name": "",
-            "price": ,
-            "count": 
-        }
+  "products": {
+    "001": {
+      "name": "AI机芯带眼睛",
+      "price": 0.0,
+      "count": 4
+    },
+    "003": {
+      "name": "AI机芯带眼睛带触摸",
+      "price": 0.0,
+      "count": 43
     }
+  }
 }
